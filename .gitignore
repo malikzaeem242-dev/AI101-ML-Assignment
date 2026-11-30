@@ -1,0 +1,31 @@
+# Datasets and large model/cache artifacts (>50 MB)
+**/data/*
+!**/data/README.md
+**/data/*.csv
+**/data/*.json
+**/data/*.parquet
+**/data/*.txt
+**/data/*.zip
+**/data/*.pt
+**/data/*.h5
+**/data/*.pkl
+**/data/Images/
+**/data/opus100_en_ur/
+**/data/opus_mt_en_ur/
+**/data/xsum_hf/
+**/data/xsum_parquet/
+**/data/t5_small/
+
+# Local caches & virtual environments
+.hf_cache/
+.torch_cache/
+.ipynb_checkpoints/
+__pycache__/
+venv/
+.venv/
+*.pyc
+*.pt
+*.pth
+*.h5
+*.ckpt
+*.log
